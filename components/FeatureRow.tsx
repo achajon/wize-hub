@@ -1,3 +1,4 @@
+import { ReactNode } from "react";
 import Kicker from "./Kicker";
 import Link from "next/link";
 import ScrollReveal from "./ScrollReveal";
@@ -9,6 +10,7 @@ interface Props {
   mockText?: string;
   mockImage?: string;
   mockImageAlt?: string;
+  mockContent?: ReactNode;
   reverse?: boolean;
   ctaLabel?: string;
   ctaHref?: string;
@@ -22,6 +24,7 @@ export default function FeatureRow({
   mockText,
   mockImage,
   mockImageAlt,
+  mockContent,
   reverse,
   ctaLabel,
   ctaHref,
@@ -63,19 +66,23 @@ export default function FeatureRow({
           )}
         </div>
         <div className={reverse ? "lg:order-1" : ""}>
-          <div className="p-0.5 rounded-2xl wz-gradient shadow-xl">
-            <div className="bg-wz-bg rounded-xl aspect-[4/3] flex items-center justify-center text-slate-400 text-sm p-5 text-center overflow-hidden">
-              {mockImage ? (
-                <img
-                  src={mockImage}
-                  alt={mockImageAlt || ""}
-                  className="w-full h-full object-cover rounded-2xl"
-                />
-              ) : (
-                mockText
-              )}
+          {mockContent ? (
+            mockContent
+          ) : (
+            <div className="p-0.5 rounded-2xl wz-gradient shadow-xl">
+              <div className="bg-wz-bg rounded-xl aspect-[4/3] flex items-center justify-center text-slate-400 text-sm p-5 text-center overflow-hidden">
+                {mockImage ? (
+                  <img
+                    src={mockImage}
+                    alt={mockImageAlt || ""}
+                    className="w-full h-full object-cover rounded-2xl"
+                  />
+                ) : (
+                  mockText
+                )}
+              </div>
             </div>
-          </div>
+          )}
         </div>
       </div>
     </ScrollReveal>

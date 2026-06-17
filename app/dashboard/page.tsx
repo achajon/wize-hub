@@ -5,6 +5,8 @@ import FeatureRow from '@/components/FeatureRow'
 import Card from '@/components/Card'
 import SectionHead from '@/components/SectionHead'
 import CtaBand from '@/components/CtaBand'
+import DesktopMockup from '@/components/DesktopMockup'
+import UnifiedInboxMock from '@/components/UnifiedInboxMock'
 
 export const metadata: Metadata = {
   title: 'Dashboard Colaborativo',
@@ -33,7 +35,11 @@ export default function DashboardPage() {
             kicker="Bandeja Unificada"
             title="Todas tus conversaciones en un solo lugar"
             description="WhatsApp, Live Chat, Email, Instagram, Telegram: todo en una bandeja. Filtra por agente, equipo, estado, prioridad o etiqueta. Busca por cliente o contenido en milisegundos."
-            mockText="[Captura: bandeja WizeHub mostrando mezcla de WhatsApp, Live Chat, Email con filtros activos]"
+            mockContent={
+              <DesktopMockup>
+                <UnifiedInboxMock />
+              </DesktopMockup>
+            }
             bullets={[
               'Mezcla nativa de todos los canales',
               'Filtros y búsqueda avanzada',

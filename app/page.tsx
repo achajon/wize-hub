@@ -23,6 +23,11 @@ import Card from "@/components/Card";
 import SectionHead from "@/components/SectionHead";
 import FeatureRow from "@/components/FeatureRow";
 import CtaBand from "@/components/CtaBand";
+import PhoneMockup from "@/components/PhoneMockup";
+import DesktopMockup from "@/components/DesktopMockup";
+import WhatsAppChatMock from "@/components/WhatsAppChatMock";
+import LiveChatMock from "@/components/LiveChatMock";
+import DashboardMock from "@/components/DashboardMock";
 
 const channels = [
   { href: "/whatsapp", icon: MessageCircle, label: "WhatsApp" },
@@ -284,8 +289,11 @@ export default function HomePage() {
             kicker="WhatsApp Business API"
             title="Convierte WhatsApp en tu canal de ventas y soporte favorito"
             description="Integra la API oficial de WhatsApp Business, envía plantillas aprobadas, recibe mensajes entrantes y gestiona múltiples números desde el mismo panel."
-            mockImage="/images/whatsapp-screen-2.png"
-            mockImageAlt="Bandeja de WhatsApp con múltiples conversaciones, plantillas y etiquetas"
+            mockContent={
+              <PhoneMockup>
+                <WhatsAppChatMock />
+              </PhoneMockup>
+            }
             ctaLabel="Conoce WhatsApp en WizeHub →"
             ctaHref="/whatsapp"
           />
@@ -294,7 +302,11 @@ export default function HomePage() {
             kicker="Live Chat"
             title="Un widget ligero, personalizable y con superpoderes"
             description="Convierte visitantes en clientes con un chat en vivo que se adapta a tu marca. Soporta archivos, emojis, formularios previos, mensajes proactivos y continuidad de conversación entre dispositivos."
-            mockText="[Captura: widget de live chat sobre una web e-commerce con mensajes proactivos]"
+            mockContent={
+              <DesktopMockup url="mitienda.com">
+                <LiveChatMock variant="desktop" />
+              </DesktopMockup>
+            }
             ctaLabel="Ver Live Chat →"
             ctaHref="/livechat"
           />
@@ -302,7 +314,11 @@ export default function HomePage() {
             kicker="Dashboard Colaborativo"
             title="Trabaja en equipo, cierra casos más rápido"
             description="Asigna conversaciones por equipos o agentes, deja notas privadas, menciona a compañeros y accede al historial completo de cada cliente."
-            mockText="[Captura: panel con inbox, notas privadas, menciones, SLA y paneles de métricas]"
+            mockContent={
+              <DesktopMockup>
+                <DashboardMock />
+              </DesktopMockup>
+            }
             ctaLabel="Explorar el Dashboard →"
             ctaHref="/dashboard"
           />
