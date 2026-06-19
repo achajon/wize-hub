@@ -14,6 +14,8 @@ import Card from '@/components/Card'
 import SectionHead from '@/components/SectionHead'
 import CtaBand from '@/components/CtaBand'
 import ScrollReveal from '@/components/ScrollReveal'
+import DesktopMockup from '@/components/DesktopMockup'
+import EcosystemMock from '@/components/EcosystemMock'
 
 export const metadata: Metadata = {
   title: 'Integraciones | WizeHub',
@@ -37,7 +39,11 @@ export default function IntegrationsPage() {
             kicker="ECOSISTEMA"
             title="Conecta tu Negocio"
             description="Tus clientes, datos de ordenes y calendarios en un solo lugar. WizeHub es el puente entre tus sistemas."
-            mockText="Ejemplo: Cliente envía mensaje. WizeHub busca automáticamente su perfil en Salesforce. Ves su historial de compras y tickets."
+            mockContent={
+              <DesktopMockup>
+                <EcosystemMock />
+              </DesktopMockup>
+            }
             bullets={[
               'Sincronización bidireccional',
               'Mapeo flexible de datos',

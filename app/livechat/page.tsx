@@ -35,7 +35,7 @@ export default function LiveChatPage() {
 
       {/* Feature Rows */}
       <section className="py-12 bg-slate-50 dark:bg-slate-900/50">
-        <div className="max-w-7xl mx-auto px-6 space-y-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-8">
           <FeatureRow
             kicker="Personalización Total"
             title="Un widget que es 100% tuyo"
@@ -77,8 +77,8 @@ export default function LiveChatPage() {
       </section>
 
       {/* Capabilities Cards */}
-      <section className="py-16">
-        <div className="max-w-7xl mx-auto px-6">
+      <section className="py-12 sm:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <SectionHead
             kicker="Funcionalidades"
             title="Todo lo que necesitas para vender 24/7"

@@ -13,6 +13,9 @@ import Card from '@/components/Card'
 import SectionHead from '@/components/SectionHead'
 import CtaBand from '@/components/CtaBand'
 import ScrollReveal from '@/components/ScrollReveal'
+import DesktopMockup from '@/components/DesktopMockup'
+import WizeflowMock from '@/components/WizeflowMock'
+import WizeflowAIMock from '@/components/WizeflowAIMock'
 
 export const metadata: Metadata = {
   title: 'WizeFlow — Bots e IA a medida',
@@ -41,7 +44,11 @@ export default function WizeFlowPage() {
             kicker="Hecho a Medida"
             title="Tu bot, no uno genérico"
             description="Nuestro equipo de especialistas en IA diseña cada bot específicamente para tu negocio. Basado en tu procesos, tu tono, tus clientes. Modelos entrenados con tus datos históricos, flujos complejos, integraciones con tu stack."
-            mockText="[Captura: conversación de bot mostrando respuestas personalizadas con contexto de negocio]"
+            mockContent={
+              <DesktopMockup>
+                <WizeflowMock />
+              </DesktopMockup>
+            }
             bullets={[
               'Diseño especializado por expertos en IA',
               'Modelos entrenados con tus datos',
@@ -55,7 +62,11 @@ export default function WizeFlowPage() {
             kicker="IA que Entiende tu Negocio"
             title="Más inteligente cada día"
             description="No es solo NLP. WizeFlow entiende tu contexto: qué es un cliente VIP, cuándo escalar a humano, cómo responder según historial del cliente. Aprende de interacciones previas y mejora continuamente."
-            mockText="[Captura: dashboard de WizeFlow mostrando aprendizaje del modelo y mejora en respuestas]"
+            mockContent={
+              <DesktopMockup>
+                <WizeflowAIMock />
+              </DesktopMockup>
+            }
           />
 
           <FeatureRow

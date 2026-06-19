@@ -33,7 +33,7 @@ export default function FeatureRow({
   return (
     <ScrollReveal>
       <div
-        className={`grid lg:grid-cols-2 gap-14 items-center py-12 ${reverse ? "lg:direction-rtl" : ""}`}
+        className={`grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-14 items-center py-12 ${reverse ? "lg:direction-rtl" : ""}`}
       >
         <div className={reverse ? "lg:order-2" : ""}>
           <Kicker>{kicker}</Kicker>

@@ -6,6 +6,11 @@ import Card from '@/components/Card'
 import SectionHead from '@/components/SectionHead'
 import CtaBand from '@/components/CtaBand'
 import ScrollReveal from '@/components/ScrollReveal'
+import PhoneMockup from '@/components/PhoneMockup'
+import NativeMock from '@/components/NativeMock'
+import MobileAppMock from '@/components/MobileAppMock'
+import NotificationsMock from '@/components/NotificationsMock'
+import PowerMock from '@/components/PowerMock'
 
 export const metadata: Metadata = {
   title: 'Apps Móviles | WizeHub',
@@ -29,7 +34,11 @@ export default function MobilePage() {
             kicker="NATIVO"
             title="Apps iOS y Android"
             description="Aplicaciones nativas construidas con SwiftUI y Jetpack Compose. Rendimiento fluido, acceso a características del dispositivo."
-            mockText="Ejemplo: Notificación push de nuevo mensaje. Desliza para responder rápidamente sin abrir la app."
+            mockContent={
+              <PhoneMockup>
+                <NativeMock />
+              </PhoneMockup>
+            }
             bullets={[
               'Interfaz nativa para cada plataforma',
               'Sincronización en tiempo real',
@@ -45,7 +54,11 @@ export default function MobilePage() {
             kicker="NOTIFICACIONES"
             title="Push Inteligentes"
             description="Notificaciones push configurables por canal y conversación. Haz ruido solo cuando importa."
-            mockText="Ejemplo: Notificación silenciosa para mensajes de baja prioridad. Alerta audible solo para clientes VIP."
+            mockContent={
+              <PhoneMockup>
+                <NotificationsMock />
+              </PhoneMockup>
+            }
             reverse
             bullets={[
               'Filtrado por prioridad',
@@ -62,7 +75,11 @@ export default function MobilePage() {
             kicker="POTENCIA"
             title="Todas las Características"
             description="No recortamos nada. Tu equipo tiene acceso a toda la plataforma en el teléfono: bandeja, plantillas, reportes, automatizaciones."
-            mockText="Ejemplo: Crea un flujo de automatización desde tu iPhone. Revisa reportes en la APP. Configura SLAs desde Android."
+            mockContent={
+              <PhoneMockup>
+                <PowerMock />
+              </PhoneMockup>
+            }
             bullets={[
               'Editor visual de flujos',
               'Reportes completos',

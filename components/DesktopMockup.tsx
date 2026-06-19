@@ -27,7 +27,7 @@ export default function DesktopMockup({
         </div>
 
         {/* Contenido de la ventana (la página + el widget) */}
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
+        <div className="relative aspect-[4/5] sm:aspect-[4/3] w-full bg-white">
           {children}
         </div>
       </div>

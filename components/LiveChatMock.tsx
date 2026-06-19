@@ -92,15 +92,15 @@ export default function LiveChatMock({ variant = "phone" }: Props) {
 
       {/* Widget de chat: panel flotante anclado a la esquina, no a toda la pantalla */}
       <div
-        className={
-          isDesktop
-            ? "absolute bottom-6 right-5 z-10 flex w-[220px] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/10"
-            : "absolute bottom-16 left-7 right-2 top-14 z-10 flex flex-col overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/10"
-        }
+          className={
+            isDesktop
+              ? "absolute bottom-6 right-2 sm:right-5 z-10 flex w-[200px] sm:w-[220px] flex-col rounded-2xl bg-white shadow-2xl ring-1 ring-black/10"
+              : "absolute bottom-16 left-7 right-2 top-14 z-10 flex flex-col overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/10"
+          }
       >
         {/* Header con marca propia */}
         <div
-          className={`wz-gradient flex items-center gap-2 px-3 text-white ${isDesktop ? "py-2" : "py-3"}`}
+          className={`wz-gradient flex items-center gap-2 px-3 text-white ${isDesktop ? "py-1.5" : "py-3"}`}
         >
           <div
             className={`relative flex shrink-0 items-center justify-center rounded-full bg-white/20 ${isDesktop ? "h-6 w-6" : "h-8 w-8"}`}
@@ -122,7 +122,7 @@ export default function LiveChatMock({ variant = "phone" }: Props) {
 
         {/* Formulario previo ya completado */}
         <div
-          className={`mx-2 rounded-lg border border-slate-200 bg-white px-2 shadow-sm ${isDesktop ? "mt-1.5 py-1.5" : "mt-2.5 py-2"}`}
+          className={`mx-2 rounded-lg border border-slate-200 bg-white px-2 shadow-sm ${isDesktop ? "mt-1 py-1" : "mt-2.5 py-2"}`}
         >
           <p className="mb-0.5 flex items-center gap-1 text-[9px] font-semibold text-emerald-600">
             <CheckCircle2 size={10} />
@@ -135,11 +135,11 @@ export default function LiveChatMock({ variant = "phone" }: Props) {
 
         {/* Hilo de conversación */}
         <div
-          className={`bg-slate-50 px-2 ${isDesktop ? "space-y-1.5 py-2" : "flex-1 space-y-2.5 overflow-y-auto py-3"}`}
+          className={`bg-slate-50 px-2 ${isDesktop ? "space-y-1 py-1.5" : "flex-1 space-y-2.5 overflow-y-auto py-3"}`}
         >
           {/* Mensaje proactivo */}
           <div
-            className={`max-w-[85%] rounded-lg rounded-tl-sm bg-white px-2 text-[10.5px] text-slate-700 shadow ${isDesktop ? "py-1.5" : "py-2"}`}
+            className={`max-w-[85%] rounded-lg rounded-tl-sm bg-white px-2 text-[10.5px] text-slate-700 shadow ${isDesktop ? "py-1" : "py-2"}`}
           >
             <p className="leading-snug">
               👋 ¿Tienes dudas sobre tu envío? ¡Aquí estamos para ayudarte!
@@ -166,7 +166,7 @@ export default function LiveChatMock({ variant = "phone" }: Props) {
           </div>
 
           {/* Continuidad entre dispositivos */}
-          <div className="flex items-center justify-center gap-1.5 rounded-full bg-slate-200/70 px-2.5 py-1 text-center text-[8px] font-medium text-slate-500">
+          <div className="flex items-center justify-center gap-1.5 rounded-full bg-slate-200/70 px-2.5 py-0.5 text-center text-[8px] font-medium text-slate-500">
             <RefreshCw size={9} className="shrink-0" />
             Continúa esta conversación desde cualquier dispositivo
           </div>
@@ -174,7 +174,7 @@ export default function LiveChatMock({ variant = "phone" }: Props) {
 
         {/* Barra de entrada */}
         <div
-          className={`flex items-center gap-2 border-t border-slate-200 bg-white px-2 ${isDesktop ? "py-1.5" : "py-2"}`}
+          className={`flex items-center gap-2 border-t border-slate-200 bg-white px-2 ${isDesktop ? "py-1" : "py-2"}`}
         >
           <Smile size={15} className="text-slate-400" />
           <div className="flex-1 rounded-full bg-slate-100 px-2.5 py-1 text-[9px] text-slate-400">

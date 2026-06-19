@@ -7,6 +7,10 @@ import SectionHead from '@/components/SectionHead'
 import CtaBand from '@/components/CtaBand'
 import DesktopMockup from '@/components/DesktopMockup'
 import UnifiedInboxMock from '@/components/UnifiedInboxMock'
+import AssignmentMock from '@/components/AssignmentMock'
+import CollaborationMock from '@/components/CollaborationMock'
+import ContextMock from '@/components/ContextMock'
+import ReportsMock from '@/components/ReportsMock'
 
 export const metadata: Metadata = {
   title: 'Dashboard Colaborativo',
@@ -53,14 +57,22 @@ export default function DashboardPage() {
             kicker="Asignaciones Inteligentes"
             title="Distribuye trabajo de forma justa"
             description="Asigna por agente, equipo o área de expertise. Round-robin automático, distribución por carga de trabajo, o habilidades específicas. Los supervisores ven todo en tiempo real."
-            mockText="[Captura: panel de asignaciones mostrando distribución de carga y métricas por agente]"
+            mockContent={
+              <DesktopMockup>
+                <AssignmentMock />
+              </DesktopMockup>
+            }
           />
 
           <FeatureRow
             kicker="Colaboración Real"
             title="El equipo trabaja como un equipo"
             description="Deja notas privadas que solo ven tus compañeros. Menciona a @alguien para pedir ayuda. Cambia agente en una conversación sin perder contexto. Sin emails, sin Slack, todo aquí."
-            mockText="[Captura: conversación con notas privadas, menciones @equipo y cambio de agente]"
+            mockContent={
+              <DesktopMockup>
+                <CollaborationMock />
+              </DesktopMockup>
+            }
             bullets={[
               'Notas privadas entre agentes',
               'Menciones @compañero',
@@ -74,14 +86,22 @@ export default function DashboardPage() {
             kicker="Contexto 360°"
             title="Cada agente ve toda la historia"
             description="Historial de conversaciones del cliente, tickets abiertos, órdenes, notas previas. Cuando un cliente vuelve, tu agente sabe exactamente qué pasó. Cero repreguntas, máxima satisfacción."
-            mockText="[Captura: panel de contexto de cliente mostrando historial, órdenes, notas y SLA]"
+            mockContent={
+              <DesktopMockup>
+                <ContextMock />
+              </DesktopMockup>
+            }
           />
 
           <FeatureRow
             kicker="Reportes y Analítica"
             title="Mide lo que importa"
             description="Dashboards en tiempo real con CSAT, tiempo de respuesta, resolución en primer contacto, volumen por canal y productividad por agente. Exporta datos, crea reportes personalizados."
-            mockText="[Captura: panel de reportes con gráficos de CSAT, respuesta time, y productividad]"
+            mockContent={
+              <DesktopMockup>
+                <ReportsMock />
+              </DesktopMockup>
+            }
           />
         </div>
       </section>

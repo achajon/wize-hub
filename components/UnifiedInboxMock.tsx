@@ -81,14 +81,14 @@ export default function UnifiedInboxMock() {
       </div>
 
       {/* Filtros por agente, equipo, estado, prioridad o etiqueta */}
-      <div className="flex items-center gap-1.5 overflow-x-auto border-b border-slate-800 px-3 py-2">
+      <div className="flex flex-wrap items-center gap-1 border-b border-slate-800 px-3 py-1.5">
         {filters.map((f) => (
           <span
             key={f.label}
-            className="flex shrink-0 items-center gap-1 rounded-full border border-slate-700 px-2 py-1 text-[9px] font-medium text-slate-300"
+            className="flex shrink-0 items-center gap-1 rounded-full border border-slate-700 px-1.5 py-0.5 text-[8px] font-medium text-slate-300"
           >
             {f.label}: {f.value}
-            <ChevronDown size={9} className="text-slate-500" />
+            <ChevronDown size={8} className="text-slate-500" />
           </span>
         ))}
       </div>

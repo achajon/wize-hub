@@ -113,15 +113,15 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative py-24 pb-18 overflow-hidden">
+      <section className="relative py-16 sm:py-24 pb-12 sm:pb-18 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute w-[1200px] h-[600px] -top-40 right-0 bg-indigo-500/15 dark:bg-indigo-500/10 rounded-full blur-3xl" />
           <div className="absolute w-[900px] h-[500px] -left-40 top-20 bg-cyan-400/12 dark:bg-cyan-400/8 rounded-full blur-3xl" />
         </div>
-        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-[1.1fr_1fr] gap-14 items-center relative">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.1fr_1fr] gap-8 sm:gap-14 items-center relative">
           <div>
             <Kicker>Plataforma omnicanal de Wize Devs</Kicker>
-            <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.08] mb-5 text-slate-900 dark:text-slate-100">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.08] mb-5 text-slate-900 dark:text-slate-100">
               Un centro de comando{" "}
               <span className="wz-text-gradient">
                 para todas tus conversaciones
@@ -147,7 +147,7 @@ export default function HomePage() {
                 Solicitar demo
               </Link>
             </div>
-            <div className="grid grid-cols-4 gap-6 mt-8 max-w-lg">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 mt-8 max-w-lg">
               {[
                 { n: "10+", l: "Canales" },
                 { n: "99.9%", l: "Uptime" },
@@ -175,7 +175,7 @@ export default function HomePage() {
                   <span className="w-2.5 h-2.5 rounded-full bg-yellow-500" />
                   <span className="w-2.5 h-2.5 rounded-full bg-green-500" />
                 </div>
-                <div className="grid grid-cols-[180px_1fr_200px] min-h-[280px] text-xs text-slate-300">
+                <div className="grid grid-cols-[140px_1fr] sm:grid-cols-[160px_1fr] lg:grid-cols-[180px_1fr_200px] min-h-[240px] sm:min-h-[280px] text-xs text-slate-300">
                   <div className="p-3 border-r border-slate-800 space-y-2">
                     {[
                       { name: "Laura G.", ch: "WhatsApp · 2 min" },
@@ -205,7 +205,7 @@ export default function HomePage() {
                       Hoy antes de las 6pm. Te envío el tracking.
                     </div>
                   </div>
-                  <div className="p-3 space-y-2">
+                  <div className="hidden lg:block p-3 space-y-2">
                     <div className="bg-slate-800 rounded-lg p-2">
                       <strong className="block text-white">Cliente</strong>Laura
                       González

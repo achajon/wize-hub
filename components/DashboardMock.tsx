@@ -51,7 +51,7 @@ export default function DashboardMock() {
       {/* Acento de marca */}
       <div className="wz-gradient h-1 w-full shrink-0" />
 
-      <div className="grid flex-1 grid-cols-[1fr_1.6fr_1.15fr] overflow-hidden">
+      <div className="grid flex-1 grid-cols-[1fr_1.6fr] lg:grid-cols-[1fr_1.6fr_1.15fr]">
         {/* Columna izquierda: inbox */}
         <div className="flex flex-col border-r border-slate-800">
           <div className="flex items-center justify-between border-b border-slate-800 px-2.5 py-2">
@@ -127,7 +127,7 @@ export default function DashboardMock() {
         </div>
 
         {/* Columna derecha: detalles y notas */}
-        <div className="flex flex-col space-y-2.5 overflow-y-auto bg-wz-bg px-2.5 py-2.5">
+        <div className="hidden lg:flex flex-col space-y-2.5 overflow-y-auto bg-wz-bg px-2.5 py-2.5">
           <div className="flex items-center gap-1.5">
             <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-indigo-500/20 text-[10px] font-bold text-indigo-300">
               LM

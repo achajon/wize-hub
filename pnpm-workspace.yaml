@@ -1,0 +1,26 @@
+allowBuilds:
+  '0': '{'
+  '1': '"'
+  '2': u
+  '3': n
+  '4': r
+  '5': s
+  '6': '-'
+  '7': r
+  '8': e
+  '9': s
+  '10': o
+  '11': l
+  '12': v
+  '13': e
+  '14': r
+  '15': '"'
+  '16': ':'
+  '17': ' '
+  '18': t
+  '19': r
+  '20': u
+  '21': e
+  '22': '}'
+  unrs-resolver: set this to true or false
+onlyBuiltDependencies: unrs-resolver

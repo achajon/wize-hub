@@ -29,7 +29,7 @@ export default function PhoneMockup({ children, className = "" }: Props) {
           </div>
 
           {/* Contenido scrollable de la app */}
-          <div className="relative z-10 h-[calc(100%-2.25rem)] overflow-y-auto">
+          <div className="relative z-10 h-[calc(100%-2.25rem)] overflow-hidden">
             {children}
           </div>
 
