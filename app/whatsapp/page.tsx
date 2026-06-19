@@ -12,6 +12,11 @@ import FeatureRow from "@/components/FeatureRow";
 import Card from "@/components/Card";
 import SectionHead from "@/components/SectionHead";
 import CtaBand from "@/components/CtaBand";
+import DesktopMockup from "@/components/DesktopMockup";
+import WhatsAppApiMock from "@/components/WhatsAppApiMock";
+import MultiAgentMock from "@/components/MultiAgentMock";
+import TemplatesCampaignsMock from "@/components/TemplatesCampaignsMock";
+import WizeFlowWhatsAppMock from "@/components/WizeFlowWhatsAppMock";
 
 export const metadata: Metadata = {
   title: "WhatsApp Business en WizeHub",
@@ -41,8 +46,11 @@ export default function WhatsAppPage() {
             kicker="API Oficial"
             title="Acceso directo a la API de WhatsApp Business"
             description="Conecta tu número verificado, envía plantillas HSM precargadas, recibe mensajes instantáneamente. WizeHub maneja toda la complejidad técnica para que tú solo configures y lanzes."
-            mockImage="/images/whatsapp-channel-configuration-1.png"
-            mockImageAlt="Panel de WizeHub con conversaciones de WhatsApp, plantillas disponibles y opciones de envío"
+            mockContent={
+              <DesktopMockup>
+                <WhatsAppApiMock />
+              </DesktopMockup>
+            }
             bullets={[
               "Verificación de marca con Meta",
               "Plantillas HSM ilimitadas",
@@ -56,16 +64,22 @@ export default function WhatsAppPage() {
             kicker="Multiagente"
             title="Múltiples agentes, un solo número"
             description="Distribuye conversaciones de WhatsApp entre tu equipo sin crear números fantásmas. Asigna automáticamente por área, cliente o round-robin. Todos ven el historial completo."
-            mockImage="/images/multichannel-people.png"
-            mockImageAlt="Panel de asignación de conversaciones con agentes, prioridades y SLA"
+            mockContent={
+              <DesktopMockup>
+                <MultiAgentMock />
+              </DesktopMockup>
+            }
           />
 
           <FeatureRow
             kicker="Plantillas y Campañas"
             title="Automatiza mensajes sin marketing fatiga"
             description="Diseña plantillas aprobadas por Meta. Envía notificaciones de pedidos, confirmaciones de citas, actualizaciones de estado y recordatorios. Todo personalizado y en tiempo real."
-            mockImage="/images/templates-hsm-variables-meta.png"
-            mockImageAlt="Constructor de plantillas HSM con variables y vista previa"
+            mockContent={
+              <DesktopMockup>
+                <TemplatesCampaignsMock />
+              </DesktopMockup>
+            }
           />
 
           <FeatureRow
@@ -73,8 +87,11 @@ export default function WhatsAppPage() {
             kicker="WizeFlow + WhatsApp"
             title="Bots inteligentes que venden y resuelven"
             description="Integra WizeFlow para automatización conversacional. Bots que califican leads, rastrean pedidos, resuelven FAQs y escalan a humanos en segundos. Entrenados con tu negocio."
-            mockImage="/images/bot-in-whatsapp.png"
-            mockImageAlt="Flujo de bot en WhatsApp resolviendo pedido, luego escalando a agente"
+            mockContent={
+              <DesktopMockup>
+                <WizeFlowWhatsAppMock />
+              </DesktopMockup>
+            }
             ctaLabel="Conocer WizeFlow →"
             ctaHref="/wizeflow"
           />

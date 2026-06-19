@@ -3,10 +3,10 @@ import { FaWhatsapp, FaInstagram, FaCommentDots, FaTelegram } from "react-icons/
 import { SiGmail } from "react-icons/si"
 
 const conversations = [
-  { initials: "LM", name: "Laura Méndez", preview: "¿Ya enviaron mi pedido?", icon: FaWhatsapp, color: "#25D366", time: "2m", active: true },
-  { initials: "CR", name: "Carlos Ruiz", preview: "¡Gracias por la ayuda!", icon: SiGmail, color: "#EA4335", time: "8m", active: false },
-  { initials: "AM", name: "Ana Morales", preview: "¿Tienen envíos a Xela?", icon: FaInstagram, color: "#E1306C", time: "15m", active: false },
-  { initials: "JP", name: "Jorge Pérez", preview: "Quiero cambiar mi talla", icon: FaCommentDots, color: "#06B6D4", time: "32m", active: false },
+  { initials: "LM", name: "Laura Méndez", preview: "¿Ya enviaron mi pedido?", icon: FaWhatsapp, color: "#25D366", time: "2m", active: true, channel: "WhatsApp" },
+  { initials: "CR", name: "Carlos Ruiz", preview: "¡Gracias por la ayuda!", icon: SiGmail, color: "#EA4335", time: "8m", active: false, channel: "Gmail" },
+  { initials: "AM", name: "Ana Morales", preview: "¿Tienen envíos a Xela?", icon: FaInstagram, color: "#E1306C", time: "15m", active: false, channel: "Instagram" },
+  { initials: "JP", name: "Jorge Pérez", preview: "Quiero cambiar mi talla", icon: FaCommentDots, color: "#06B6D4", time: "32m", active: false, channel: "Live Chat" },
 ]
 
 export default function NativeMock() {

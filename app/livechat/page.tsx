@@ -12,6 +12,12 @@ import FeatureRow from '@/components/FeatureRow'
 import Card from '@/components/Card'
 import SectionHead from '@/components/SectionHead'
 import CtaBand from '@/components/CtaBand'
+import DesktopMockup from '@/components/DesktopMockup'
+import PhoneMockup from '@/components/PhoneMockup'
+import LiveChatCustomMock from '@/components/LiveChatCustomMock'
+import AsyncChatMock from '@/components/AsyncChatMock'
+import ProactiveMock from '@/components/ProactiveMock'
+import FormBotMock from '@/components/FormBotMock'
 
 export const metadata: Metadata = {
   title: 'Live Chat — Widget de chat en vivo',
@@ -40,7 +46,11 @@ export default function LiveChatPage() {
             kicker="Personalización Total"
             title="Un widget que es 100% tuyo"
             description="Olvida los chats genéricos. Personaliza colores, tipografía, posición y comportamiento. Modo claro u oscuro, multiidioma, formato de burbuja o cuadro. Solo un snippet JS y listo."
-            mockText="[Captura: múltiples variantes del widget live chat en diferentes marcas y formatos]"
+            mockContent={
+              <DesktopMockup>
+                <LiveChatCustomMock />
+              </DesktopMockup>
+            }
             bullets={[
               'Modo claro y oscuro automático',
               'Multi-idioma (20+ idiomas)',
@@ -54,14 +64,22 @@ export default function LiveChatPage() {
             kicker="Conversaciones Asincrónicas"
             title="El cliente responde cuando puede"
             description="No todos quieren esperar. Deja que tus visitantes escriban mensajes, cierren la pestaña y sigan con su día. Reciben notificaciones cuando respondes, y la charla continúa donde se quedó."
-            mockText="[Captura: widget mostrando mensajes sin respuesta y retorno del cliente horas después]"
+            mockContent={
+              <DesktopMockup>
+                <AsyncChatMock />
+              </DesktopMockup>
+            }
           />
 
           <FeatureRow
             kicker="Mensajes Proactivos"
             title="Ofrece ayuda antes de que la pidan"
             description="Dispara mensajes automáticos basados en comportamiento del visitante. ¿Pasó 3 minutos en la página? Pregunta si necesita ayuda. ¿Abandonó el carrito? Ofrécele un descuento. Sin spam, puro ROI."
-            mockText="[Captura: flujo de mensajes proactivos basados en tiempo, scroll, or abandono de carrito]"
+            mockContent={
+              <DesktopMockup>
+                <ProactiveMock />
+              </DesktopMockup>
+            }
           />
 
           <FeatureRow
@@ -69,7 +87,11 @@ export default function LiveChatPage() {
             kicker="Formularios y Bots"
             title="Califica leads antes de la conversación"
             description="Formularios previos inteligentes que recopilan datos clave. Integra WizeFlow para chatbots que resuelven preguntas frecuentes, califican leads y escalan a humanos. Todo sin abandonar el chat."
-            mockText="[Captura: formulario previo en widget, luego bot respondiendo, luego escalada a agente]"
+            mockContent={
+              <DesktopMockup>
+                <FormBotMock />
+              </DesktopMockup>
+            }
             ctaLabel="Descubre WizeFlow →"
             ctaHref="/wizeflow"
           />

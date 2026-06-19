@@ -22,5 +22,5 @@ allowBuilds:
   '20': u
   '21': e
   '22': '}'
-  unrs-resolver: set this to true or false
+  unrs-resolver: false
 onlyBuiltDependencies: unrs-resolver

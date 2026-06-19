@@ -16,6 +16,7 @@ import ScrollReveal from '@/components/ScrollReveal'
 import DesktopMockup from '@/components/DesktopMockup'
 import WizeflowMock from '@/components/WizeflowMock'
 import WizeflowAIMock from '@/components/WizeflowAIMock'
+import EscalamientoMock from '@/components/EscalamientoMock'
 
 export const metadata: Metadata = {
   title: 'WizeFlow — Bots e IA a medida',
@@ -73,7 +74,11 @@ export default function WizeFlowPage() {
             kicker="Escalamiento Humano"
             title="Bots que saben cuándo ceder"
             description="WizeFlow detecta automáticamente cuándo necesitas a un humano. No lo obliga al cliente a escribir 'hablar con agente'. Escala suavemente y los agentes ven el contexto completo de la conversación con el bot."
-            mockText="[Captura: transición de bot a agente humano sin perder contexto]"
+            mockContent={
+              <DesktopMockup>
+                <EscalamientoMock />
+              </DesktopMockup>
+            }
           />
         </div>
       </section>
