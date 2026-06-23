@@ -1,4 +1,4 @@
-import { Bot, User, ArrowRight, Sparkles, ChevronRight } from "lucide-react";
+import { Bot, ArrowRight, Sparkles, ChevronRight } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 
 const chatSteps = [
@@ -16,7 +16,6 @@ const chatSteps = [
     role: "bot",
     message:
       "Claro, tu pedido #WZ-4821 está en tránsito y llegará mañana antes de las 6 PM.",
-    quickReplies: ["Rastrear envío", "Hablar con agente"],
     time: "10:31",
   },
 ];
@@ -91,37 +90,11 @@ export default function WizeFlowWhatsAppMock() {
                   <p className="text-[6px] font-semibold text-cyan-400 mb-0.5">Bot WizeFlow</p>
                 )}
                 <p className="text-[8px] leading-relaxed">{step.message}</p>
-                {step.quickReplies && (
-                  <div className="flex gap-1 mt-1">
-                    {step.quickReplies.map((qr) => (
-                      <span
-                        key={qr}
-                        className="rounded-full border border-indigo-500/30 px-1.5 py-[1px] text-[6px] text-indigo-400"
-                      >
-                        {qr}
-                      </span>
-                    ))}
-                  </div>
-                )}
+
                 <p className="text-right text-[6px] text-slate-600 mt-0.5">{step.time}</p>
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Escalation notice */}
-        <div className="mt-2 rounded-lg border border-amber-800/50 bg-amber-500/5 px-2 py-1">
-          <div className="flex items-center gap-1.5">
-            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-amber-500/20">
-              <User size={8} className="text-amber-400" />
-            </span>
-            <p className="text-[7px] font-medium text-amber-400">
-              Escalado a agente humano
-            </p>
-          </div>
-          <p className="text-[7px] text-slate-500 mt-0.5">
-            Ana G. retomó la conversación en 3 segundos con historial completo
-          </p>
         </div>
       </div>
 

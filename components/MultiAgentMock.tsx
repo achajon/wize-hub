@@ -40,12 +40,21 @@ const agents = [
     conversations: 0,
     status: "Ausente",
   },
+  {
+    name: "Bot AI",
+    role: "Automático",
+    avatar: "🤖",
+    active: true,
+    conversations: 99,
+    status: "En línea",
+    isBot: true,
+  },
 ];
 
 const queue = [
-  { client: "Laura Méndez", area: "Ventas", time: "2 min", priority: "Alta" },
-  { client: "Ricardo Paz", area: "Soporte", time: "5 min", priority: "Media" },
-  { client: "Sofía Vega", area: "Logística", time: "8 min", priority: "Media" },
+  { client: "Laura Méndez", area: "Ventas", time: "2 min", priority: "Alta", assignedTo: agents[0] },
+  { client: "Ricardo Paz", area: "Soporte", time: "5 min", priority: "Media", assignedTo: agents[1] },
+  { client: "Sofía Vega", area: "Logística", time: "8 min", priority: "Media", assignedTo: agents[4] },
 ];
 
 export default function MultiAgentMock() {
@@ -60,7 +69,7 @@ export default function MultiAgentMock() {
         <p className="wz-text-gradient text-[11px] font-bold">Distribución Multiagente</p>
         <span className="ml-auto flex items-center gap-1 rounded-full bg-indigo-500/15 px-1.5 py-0.5 text-[7px] font-medium text-indigo-400">
           <Users size={9} />
-          4 agentes
+          {agents.filter((a) => !a.isBot).length} agentes
         </span>
       </div>
 
@@ -87,7 +96,7 @@ export default function MultiAgentMock() {
           Agentes disponibles
         </p>
         <div className="grid grid-cols-2 gap-1">
-          {agents.map((a) => (
+          {agents.filter((a) => !a.isBot).map((a) => (
             <div
               key={a.name}
               className="flex items-center gap-1.5 rounded-lg border border-slate-800 px-2 py-1"
@@ -159,6 +168,21 @@ export default function MultiAgentMock() {
                   <Circle size={5} className="mr-0.5 inline fill-slate-500" />
                   {q.area} · Espera {q.time}
                 </p>
+                {q.assignedTo.isBot ? (
+                  <p className="truncate text-[6px] text-emerald-400">
+                    Asignado a bot{" "}
+                    <span className="rounded-full bg-emerald-500/15 px-1 py-0.5 text-[6px] font-medium text-emerald-400">
+                      Automático
+                    </span>
+                  </p>
+                ) : (
+                  <p className="truncate text-[6px] text-indigo-400">
+                    Asignado a {q.assignedTo.name}{" "}
+                    <span className="rounded-full bg-indigo-500/15 px-1 py-0.5 text-[6px] font-medium text-indigo-400">
+                      {q.assignedTo.role}
+                    </span>
+                  </p>
+                )}
               </div>
               <ArrowRight size={10} className="shrink-0 text-indigo-400" />
             </div>
