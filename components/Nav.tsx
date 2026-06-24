@@ -48,6 +48,20 @@ export default function Nav() {
     return () => { document.body.style.overflow = '' }
   }, [mobileOpen])
 
+  useEffect(() => {
+    let wasDesktop = window.innerWidth >= 1024
+    const onResize = () => {
+      const isDesktop = window.innerWidth >= 1024
+      if (wasDesktop !== isDesktop) {
+        setMobileOpen(false)
+        setDropdown(null)
+        wasDesktop = isDesktop
+      }
+    }
+    window.addEventListener('resize', onResize)
+    return () => window.removeEventListener('resize', onResize)
+  }, [])
+
   const closeAll = useCallback(() => {
     setMobileOpen(false)
     setDropdown(null)
@@ -119,13 +133,11 @@ export default function Nav() {
           </div>
         </div>
 
-        {/* Mobile backdrop */}
+        {/* Mobile backdrop & panel */}
         {mobileOpen && (
-          <div className="lg:hidden fixed inset-0 top-[64px] sm:top-[72px] z-40 bg-black/40" onClick={() => setMobileOpen(false)} />
-        )}
-
-        {/* Mobile panel */}
-        <div className={`lg:hidden fixed top-[64px] sm:top-[72px] right-0 z-50 h-[calc(100vh-64px)] sm:h-[calc(100vh-72px)] w-full max-w-sm bg-white dark:bg-wz-bg2 border-l border-slate-200 dark:border-slate-700 shadow-2xl transform transition-transform duration-300 ${mobileOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+          <>
+            <div className="lg:hidden fixed inset-0 top-[64px] sm:top-[72px] z-40 bg-black/40" onClick={() => setMobileOpen(false)} />
+            <div className="lg:hidden fixed top-[64px] sm:top-[72px] right-0 z-50 h-[calc(100vh-64px)] sm:h-[calc(100vh-72px)] w-full max-w-sm bg-white dark:bg-wz-bg2 border-l border-slate-200 dark:border-slate-700 shadow-2xl">
           <div className="h-full overflow-y-auto p-5 sm:p-6">
             <div className="space-y-5 sm:space-y-6">
               <div>
@@ -171,6 +183,8 @@ export default function Nav() {
             </div>
           </div>
         </div>
+          </>
+        )}
       </nav>
     </>
   )
