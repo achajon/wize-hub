@@ -47,7 +47,7 @@ export default function WhatsAppPage() {
             title="Acceso directo a la API de WhatsApp Business"
             description="Conecta tu número verificado, envía plantillas HSM precargadas, recibe mensajes instantáneamente. WizeHub maneja toda la complejidad técnica para que tú solo configures y lanzes."
             mockContent={
-              <DesktopMockup>
+              <DesktopMockup aspect="aspect-[4/6] sm:aspect-[4/3.5]">
                 <WhatsAppApiMock />
               </DesktopMockup>
             }

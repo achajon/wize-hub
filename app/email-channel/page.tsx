@@ -6,6 +6,10 @@ import Card from '@/components/Card'
 import SectionHead from '@/components/SectionHead'
 import CtaBand from '@/components/CtaBand'
 import ScrollReveal from '@/components/ScrollReveal'
+import DesktopMockup from '@/components/DesktopMockup'
+import EmailCollaborationMock from '@/components/EmailCollaborationMock'
+import TemplatesMock from '@/components/TemplatesMock'
+import AutomationMock from '@/components/AutomationMock'
 
 export const metadata: Metadata = {
   title: 'Canal de Email | WizeHub',
@@ -24,54 +28,61 @@ export default function EmailChannelPage() {
       />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <ScrollReveal>
-          <FeatureRow
-            kicker="COLABORACIÓN"
-            title="Bandeja Compartida"
-            description="Todos tus agentes pueden ver, responder y colaborar en los mismos emails. Evita respuestas duplicadas y mantén el contexto completo de cada conversación."
-            mockText="Ejemplo: Tu equipo de soporte responde coordenadamente desde una bandeja central."
-            bullets={[
-              'Asignación automática de tickets',
-              'Notas privadas entre agentes',
-              'Historial completo visible'
-            ]}
-            ctaLabel="Conocer más"
-            ctaHref="#"
-          />
-        </ScrollReveal>
+        <FeatureRow
+          kicker="COLABORACIÓN"
+          title="Bandeja Compartida"
+          description="Todos tus agentes pueden ver, responder y colaborar en los mismos emails. Evita respuestas duplicadas y mantén el contexto completo de cada conversación."
+          mockContent={
+            <DesktopMockup url="email.wizehub.com">
+              <EmailCollaborationMock />
+            </DesktopMockup>
+          }
+          bullets={[
+            'Asignación automática de tickets',
+            'Notas privadas entre agentes',
+            'Historial completo visible'
+          ]}
+          ctaLabel="Conocer más"
+          ctaHref="#"
+          noAnimation
+        />
 
-        <ScrollReveal>
-          <FeatureRow
-            kicker="EFICIENCIA"
-            title="Plantillas y Firmas"
-            description="Crea plantillas reutilizables para respuestas comunes. Usa variables dinámicas para personalizarlas al cliente."
-            mockText="Ejemplo: Plantilla de bienvenida con nombre del cliente insertado automáticamente."
-            reverse
-            bullets={[
-              'Editor de plantillas visual',
-              'Variables dinámicas ({nombre}, {email})',
-              'Categorización por tema'
-            ]}
-            ctaLabel="Ver características"
-            ctaHref="#"
-          />
-        </ScrollReveal>
+        <FeatureRow
+          kicker="EFICIENCIA"
+          title="Plantillas y Firmas"
+          description="Crea plantillas reutilizables para respuestas comunes. Usa variables dinámicas para personalizarlas al cliente."
+          mockContent={
+            <DesktopMockup url="plantillas.wizehub.com">
+              <TemplatesMock />
+            </DesktopMockup>
+          }
+          reverse
+          bullets={[
+            'Editor de plantillas visual',
+            'Variables dinámicas ({nombre}, {email})',
+            'Categorización por tema'
+          ]}
+          ctaLabel="Ver características"
+          ctaHref="#"
+        />
 
-        <ScrollReveal>
-          <FeatureRow
-            kicker="AUTOMATIZACIÓN"
-            title="Flujos Inteligentes"
-            description="Automatiza respuestas por palabras clave, horarios o eventos. Reduce tiempos de respuesta sin sacrificar calidad."
-            mockText="Ejemplo: Auto-respuesta 'Recibirás tu pedido en 24h' cuando detecta 'rastreo'."
-            bullets={[
-              'Triggers por palabras clave',
-              'Condiciones por hora/fecha',
-              'Escalado automático'
-            ]}
-            ctaLabel="Explorar"
-            ctaHref="#"
-          />
-        </ScrollReveal>
+        <FeatureRow
+          kicker="AUTOMATIZACIÓN"
+          title="Flujos Inteligentes"
+          description="Automatiza respuestas por palabras clave, horarios o eventos. Reduce tiempos de respuesta sin sacrificar calidad."
+          mockContent={
+            <DesktopMockup url="automation.wizehub.com">
+              <AutomationMock />
+            </DesktopMockup>
+          }
+          bullets={[
+            'Triggers por palabras clave',
+            'Condiciones por hora/fecha',
+            'Escalado automático'
+          ]}
+          ctaLabel="Explorar"
+          ctaHref="#"
+        />
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50 dark:bg-wz-bg2">

@@ -4,12 +4,14 @@ interface Props {
   children?: ReactNode;
   className?: string;
   url?: string;
+  aspect?: string;
 }
 
 export default function DesktopMockup({
   children,
   className = "",
   url = "wizehub.com",
+  aspect = "aspect-[4/5] sm:aspect-[4/3]",
 }: Props) {
   return (
     <div className={`mx-auto w-full max-w-[640px] ${className}`}>
@@ -27,7 +29,7 @@ export default function DesktopMockup({
         </div>
 
         {/* Contenido de la ventana (la página + el widget) */}
-        <div className="relative aspect-[4/5] sm:aspect-[4/3] w-full bg-black">
+        <div className={`relative ${aspect} w-full bg-black`}>
           {children}
         </div>
       </div>

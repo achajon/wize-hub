@@ -75,7 +75,7 @@ export default function WizeFlowPage() {
             title="Bots que saben cuándo ceder"
             description="WizeFlow detecta automáticamente cuándo necesitas a un humano. No lo obliga al cliente a escribir 'hablar con agente'. Escala suavemente y los agentes ven el contexto completo de la conversación con el bot."
             mockContent={
-              <DesktopMockup>
+              <DesktopMockup aspect="aspect-[4/6] sm:aspect-[4/3.5]">
                 <EscalamientoMock />
               </DesktopMockup>
             }

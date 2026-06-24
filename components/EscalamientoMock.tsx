@@ -24,7 +24,7 @@ export default function EscalamientoMock() {
       </div>
 
       {/* Chat messages */}
-      <div className="flex-1 space-y-1.5 overflow-y-auto px-3 py-2">
+      <div className="flex-1 space-y-1.5 px-3 py-2">
         {messages.map((msg, i) => (
           <div key={i} className={`flex ${msg.role === "user" ? "justify-end" : "justify-start"}`}>
             <div className={`max-w-[85%] rounded-xl px-2.5 py-1.5 ${

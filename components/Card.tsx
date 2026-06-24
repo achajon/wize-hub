@@ -11,7 +11,7 @@ interface Props {
 export default function Card({ icon: Icon, title, description, delay = 0 }: Props) {
   return (
     <ScrollReveal delay={delay}>
-      <div className="bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-xl transition-all h-full">
+      <div className="bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 rounded-2xl p-7 h-full">
         {Icon && (
           <div className="w-11 h-11 rounded-xl bg-indigo-500/10 dark:bg-indigo-400/15 flex items-center justify-center mb-4">
             <Icon size={24} strokeWidth={1.5} className="text-indigo-600 dark:text-indigo-400" />
